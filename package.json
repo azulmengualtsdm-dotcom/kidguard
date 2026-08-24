@@ -1,0 +1,20 @@
+{
+  "name": "kidguard",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/azulmengualtsdm-dotcom/kidguard#readme",
+  "bugs": {
+    "url": "https://github.com/azulmengualtsdm-dotcom/kidguard/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azulmengualtsdm-dotcom/kidguard.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch app.js"
+  }
+}
